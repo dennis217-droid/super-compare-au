@@ -137,10 +137,10 @@
           },
           {
             "@type": "Question",
-            "name": "What are the concessional and non-concessional contribution caps for 2024–25?",
+            "name": "What are the concessional and non-concessional contribution caps for 2026–27?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For 2024–25, the concessional contributions cap (pre-tax, including employer SG and salary sacrifice) is $30,000. The non-concessional cap (after-tax) is $120,000, or up to $360,000 over three years using the bring-forward rule for eligible members. Members with a total super balance below $500,000 can also carry forward unused concessional cap space from the previous five years."
+              "text": "For 2026–27, the concessional contributions cap (pre-tax, including employer SG and salary sacrifice) is $32,500. The non-concessional cap (after-tax) is $130,000, or up to $390,000 over three years using the bring-forward rule for eligible members. Members with a total super balance below $500,000 can also carry forward unused concessional cap space from the previous five years."
             }
           },
           {
@@ -2712,7 +2712,7 @@
 <section id="contributions">
   <div class="container">
     <div data-animate>
-      <div class="section-label data-section-label">2025–26 Rules</div>
+      <div class="section-label data-section-label">2026–27 Rules</div>
       <h2 class="section-title">Contribution Caps Explained</h2>
       <p class="section-subtitle">How much you can put into super each year — and how your employer's SG contributions eat into your concessional cap.</p>
     </div>
@@ -2721,36 +2721,36 @@
         <div class="caps-table-wrap">
           <table class="caps-table">
             <thead>
-              <tr><th>Type</th><th>2024–25 Cap</th><th>Tax rate</th><th>Who contributes</th></tr>
+              <tr><th>Type</th><th>2026–27 Cap</th><th>Tax rate</th><th>Who contributes</th></tr>
             </thead>
             <tbody>
               <tr>
                 <td>Concessional (pre-tax)</td>
-                <td><span class="highlight">$30,000</span></td>
+                <td><span class="highlight">$32,500</span></td>
                 <td>15% in super</td>
                 <td>Employer SG + salary sacrifice + personal deductible</td>
               </tr>
               <tr>
                 <td>Non-concessional (after-tax)</td>
-                <td><span class="highlight">$120,000</span></td>
+                <td><span class="highlight">$130,000</span></td>
                 <td>0% (already taxed)</td>
                 <td>Personal after-tax contributions</td>
               </tr>
               <tr>
                 <td>Non-concessional 3-yr bring-forward</td>
-                <td><span class="highlight">$360,000</span></td>
+                <td><span class="highlight">$390,000</span></td>
                 <td>0%</td>
-                <td>If balance &lt; $1.66M; triggered automatically</td>
+                <td>If balance &lt; $1.84M; triggered automatically</td>
               </tr>
               <tr>
                 <td>Total super balance limit</td>
-                <td><span class="highlight">$1.9M</span></td>
+                <td><span class="highlight">$2.1M</span></td>
                 <td>—</td>
                 <td>Above this, non-concessional contributions are nil</td>
               </tr>
               <tr>
                 <td>Transfer Balance Cap</td>
-                <td><span class="highlight">$1.9M</span></td>
+                <td><span class="highlight">$2.1M</span></td>
                 <td>—</td>
                 <td>Max you can move from accumulation to pension phase</td>
               </tr>
@@ -2764,7 +2764,7 @@
                 <td>Div 296 tax threshold</td>
                 <td><span class="highlight">$3,000,000</span></td>
                 <td>+15% on earnings</td>
-                <td>Applies to balances above $3M from 2025–26</td>
+                <td>Applies to balances above $3M from 1 July 2026</td>
               </tr>
             </tbody>
           </table>
@@ -2772,7 +2772,7 @@
       </div>
       <div class="sg-visual" data-animate data-animate-delay="2">
         <h3>How much SG eats into your concessional cap</h3>
-        <p>Move the slider to see how your employer's 11.5% Super Guarantee fills the $30,000 concessional cap.</p>
+        <p>Move the slider to see how your employer's 12% Super Guarantee fills the $32,500 concessional cap.</p>
         <div class="input-label" style="margin-bottom:10px">
           <span style="font-size:13px;font-weight:600;color:var(--gray-200)">Annual salary</span>
           <span class="input-value" id="salaryDisplay">$100,000</span>
@@ -2781,8 +2781,8 @@
         <div style="margin-top:28px">
           <div class="sg-bar-wrap">
             <div class="sg-bar-label">
-              <span>Employer SG (11.5%)</span>
-              <span id="sgAmount" style="color:var(--gold-400);font-weight:700">$11,500</span>
+              <span>Employer SG (12%)</span>
+              <span id="sgAmount" style="color:var(--gold-400);font-weight:700">$12,000</span>
             </div>
             <div class="sg-bar-track">
               <div class="sg-bar-fill" id="sgBar" style="background:#60a5fa;width:38%"></div>
@@ -2791,14 +2791,14 @@
           <div class="sg-bar-wrap">
             <div class="sg-bar-label">
               <span>Remaining for salary sacrifice / personal deductible</span>
-              <span id="remainingAmount" style="color:#86efac;font-weight:700">$18,500</span>
+              <span id="remainingAmount" style="color:#86efac;font-weight:700">$20,500</span>
             </div>
             <div class="sg-bar-track">
               <div class="sg-bar-fill" id="remainingBar" style="background:#86efac;width:62%"></div>
             </div>
           </div>
         </div>
-        <div class="sg-note" id="sgNote">At a $100,000 salary your employer contributes $11,500 in SG, leaving $18,500 of your $30,000 concessional cap for additional contributions.</div>
+        <div class="sg-note" id="sgNote">At a $100,000 salary your employer contributes $12,000 in SG, leaving $20,500 of your $32,500 concessional cap for additional contributions.</div>
       </div>
     </div>
   </div>
@@ -3738,8 +3738,8 @@ window.addEventListener('resize', drawProjection);
 // ── CONTRIBUTION CAPS SG CALCULATOR ──
 function updateSG() {
   const salary = +document.getElementById('salarySlider').value;
-  const cap = 30000;
-  const sg = Math.round(salary * 0.115);
+  const cap = 32500;
+  const sg = Math.round(salary * 0.12);
   const remaining = Math.max(cap - sg, 0);
   const sgCapped = Math.min(sg, cap);
 
@@ -3751,9 +3751,9 @@ function updateSG() {
 
   let note;
   if (sg >= cap) {
-    note = `At a $${salary.toLocaleString('en-AU')} salary, your employer's SG ($${sg.toLocaleString('en-AU')}) already fills or exceeds the $30,000 concessional cap. You have no room for additional concessional contributions without triggering excess contributions tax.`;
+    note = `At a $${salary.toLocaleString('en-AU')} salary, your employer's SG ($${sg.toLocaleString('en-AU')}) already fills or exceeds the $32,500 concessional cap. You have no room for additional concessional contributions without triggering excess contributions tax.`;
   } else {
-    note = `At a $${salary.toLocaleString('en-AU')} salary your employer contributes $${sgCapped.toLocaleString('en-AU')} in SG, leaving $${remaining.toLocaleString('en-AU')} of your $30,000 concessional cap for salary sacrifice or personal deductible contributions.`;
+    note = `At a $${salary.toLocaleString('en-AU')} salary your employer contributes $${sgCapped.toLocaleString('en-AU')} in SG, leaving $${remaining.toLocaleString('en-AU')} of your $32,500 concessional cap for salary sacrifice or personal deductible contributions.`;
   }
   document.getElementById('sgNote').textContent = note;
 }
@@ -3764,11 +3764,11 @@ const glossaryTerms = [
   { name: 'SMSF', abbr: 'Self-Managed Super Fund', def: 'A superannuation fund you manage yourself. You are the trustee and bear full legal responsibility for compliance with the SIS Act. Maximum 6 members.' },
   { name: 'BDBN', abbr: 'Binding Death Benefit Nomination', def: 'A legal instruction telling your SMSF trustees who must receive your super benefits when you die. Unlike a non-binding nomination, trustees have no discretion. BDBNs typically lapse after 3 years unless non-lapsing.' },
   { name: 'LRBA', abbr: 'Limited Recourse Borrowing Arrangement', def: 'The mechanism by which an SMSF can borrow money to purchase a single asset (e.g. property or shares). The lender\'s recourse is limited to that asset — they cannot claim other fund assets if the loan defaults.' },
-  { name: 'Concessional Contribution', abbr: null, def: 'A before-tax contribution to super — including employer SG, salary sacrifice, and personal contributions claimed as a tax deduction. Taxed at 15% inside the fund. Capped at $30,000/year in 2024–25.' },
+  { name: 'Concessional Contribution', abbr: null, def: 'A before-tax contribution to super — including employer SG, salary sacrifice, and personal contributions claimed as a tax deduction. Taxed at 15% inside the fund. Capped at $32,500/year in 2026–27.' },
   { name: 'Non-Concessional Contribution', abbr: 'NCC', def: 'An after-tax personal contribution to super. No tax deduction is claimed. Taxed at 0% inside the fund. Capped at $120,000/year, or $360,000 over 3 years using the bring-forward rule.' },
-  { name: 'SG', abbr: 'Super Guarantee', def: 'The mandatory employer contribution — currently 11.5% of ordinary time earnings (rising to 12% from 1 July 2025). Counts toward your concessional contributions cap.' },
+  { name: 'SG', abbr: 'Super Guarantee', def: 'The mandatory employer contribution — 12% of ordinary time earnings (or qualifying earnings from 1 July 2026 under Payday Super), the final scheduled increase. Counts toward your concessional contributions cap.' },
   { name: 'Transfer Balance Cap', abbr: 'TBC', def: 'The maximum amount you can move from your super accumulation account into a tax-free pension phase account. Currently $1.9 million (indexed). Earnings on amounts in pension phase are tax-free.' },
-  { name: 'Division 296 Tax', abbr: null, def: 'A proposed additional 15% tax on super earnings attributed to balances above $3 million — taking the effective tax rate on those earnings to 30%. Applies to both realised and unrealised gains. Expected from 2025–26.' },
+  { name: 'Division 296 Tax', abbr: null, def: 'An additional 15% tax on super earnings attributed to balances above $3 million — taking the effective tax rate on those earnings to 30%. Applies to both realised and unrealised gains. In effect from 1 July 2026.' },
   { name: 'In-House Asset', abbr: 'IHA', def: 'An asset where the SMSF loans money to, or invests in, a related party. Limited to 5% of total fund assets. Breaching this limit is one of the most common SMSF compliance failures.' },
   { name: 'Arm\'s Length', abbr: null, def: 'The requirement that all SMSF transactions occur on terms that would be expected between unrelated parties. Buying, selling, or leasing assets at non-market prices to or from related parties breaches the SIS Act.' },
   { name: 'MySuper', abbr: null, def: 'A low-cost, simple default super product. APRA-regulated funds must offer a MySuper product to employees who haven\'t chosen a fund. Fees are capped and returns are benchmarked annually by APRA.' },
