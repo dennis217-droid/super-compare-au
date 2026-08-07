@@ -1,0 +1,41 @@
+# MySuperChoices
+
+> Independent, no-commission comparison of Self-Managed Super Funds (SMSF) vs Australian industry super funds. Covers costs, returns, investment control, compliance, and the 2026 legislative changes (Division 296 tax, the residential LRBA ban, Payday Super).
+
+MySuperChoices is an independent Australian resource — not a financial adviser, fund, or product issuer. Content is for general information only and should not be treated as personal financial advice. All figures reference 2026–27 superannuation rules (12% Super Guarantee, $32,500 concessional cap, $3M Division 296 threshold) unless otherwise stated.
+
+## Core comparison tool
+
+- [Home / SMSF vs Industry Super Comparison](https://mysuperchoices.com/): Interactive comparison covering cost break-even calculator, 20-year balance projection, investment flexibility grid, contribution caps, compliance calendar, and a super glossary.
+
+## Guides
+
+- [Is an SMSF Worth It in 2026?](https://mysuperchoices.com/articles/is-smsf-worth-it-2026.html): Break-even balance analysis ($350K–$500K) and the cost math behind the SMSF vs industry fund decision.
+- [SMSF vs AustralianSuper](https://mysuperchoices.com/articles/smsf-vs-australiansuper.html): Fee crossover table across balance levels from $100K to $1M.
+- [How Much Does an SMSF Cost Per Year?](https://mysuperchoices.com/articles/smsf-annual-cost-guide.html): Full breakdown of mandatory and optional SMSF running costs.
+- [How to Set Up an SMSF in Australia](https://mysuperchoices.com/articles/how-to-set-up-smsf-australia.html): 7-step setup process, cost table, common mistakes, and a printable checklist.
+- [SMSF Compliance Checklist](https://mysuperchoices.com/articles/smsf-compliance-checklist.html): Annual trustee obligations and ATO deadlines.
+- [Best Super Fund in Australia 2026](https://mysuperchoices.com/articles/best-super-fund-australia-2026.html): How to compare APRA-regulated funds and SMSFs by balance tier.
+- [Hostplus vs AustralianSuper Fees 2026](https://mysuperchoices.com/articles/hostplus-vs-australiansuper-fees.html): Side-by-side fee comparison across six balance levels.
+
+## Property
+
+- [SMSF Property Rules 2026](https://mysuperchoices.com/articles/smsf-property-rules-2026.html): The residential LRBA borrowing ban effective 10 August 2026, and what's grandfathered.
+- [Can I Use My Super to Buy a House?](https://mysuperchoices.com/articles/can-i-use-super-to-buy-house.html): What's allowed, what's banned, and the First Home Super Saver Scheme.
+
+## Tax & legislation
+
+- [What Is Division 296 Tax?](https://mysuperchoices.com/articles/division-296-tax-smsf.html): The additional 15% tax on super earnings above $3 million, effective 1 July 2026.
+- [Payday Super and SMSFs](https://mysuperchoices.com/articles/payday-super-smsf-guide.html): The 1 July 2026 reform requiring employer contributions within 7 days of payday.
+
+## Latest news & trends (2026)
+
+- [SMSF Statistics 2026](https://mysuperchoices.com/articles/smsf-statistics-2026.html): ATO data — 672,805 funds, $1.06 trillion in assets, record growth.
+- [SMSF Scams Warning 2026](https://mysuperchoices.com/articles/smsf-scams-warning-2026.html): ASIC's FY26 auditor enforcement actions and common rollover/crypto scam patterns.
+- [SMSF Death Benefits & Binding Nominations](https://mysuperchoices.com/articles/smsf-death-benefits-nominations.html): Estate planning for SMSF trustees, including binding death benefit nominations.
+- [Holding Cryptocurrency in Your SMSF](https://mysuperchoices.com/articles/smsf-cryptocurrency-rules-2026.html): ATO compliance rules for SMSF crypto custody, record-keeping, and tax treatment.
+
+## Optional
+
+- [Articles index](https://mysuperchoices.com/articles/): Full filterable list of all guides above.
+- [Sitemap](https://mysuperchoices.com/sitemap.xml)
