@@ -8,6 +8,7 @@ MySuperChoices is an independent Australian resource — not a financial adviser
 
 - [Home / SMSF vs Industry Super Comparison](https://mysuperchoices.com/): Interactive comparison covering cost break-even calculator, 20-year balance projection, investment flexibility grid, contribution caps, compliance calendar, and a super glossary.
 - [About MySuperChoices](https://mysuperchoices.com/about.html): Who publishes this site, editorial policy, methodology for all figures shown, and primary sources cited (ATO, ASIC, APRA, Treasury). MySuperChoices does not hold an AFSL and does not provide personal financial advice.
+- [Privacy Policy](https://mysuperchoices.com/privacy.html): No cookies, no analytics, no tracking. All calculators run client-side; no personal data is collected or stored.
 - [State of SMSF 2026](https://mysuperchoices.com/state-of-smsf-2026.html): Free, citable industry data report — fund counts, total assets, growth trends, and 2026 legislative impact, sourced from ATO/ASIC/APRA and updated quarterly. Includes ready-to-copy citation and embed snippets.
 
 ## Guides

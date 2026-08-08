@@ -45,6 +45,12 @@
         "@id": "https://mysuperchoices.com/#organization",
         "name": "MySuperChoices",
         "url": "https://mysuperchoices.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://mysuperchoices.com/logo.png",
+          "width": 512,
+          "height": 512
+        },
         "description": "Independent superannuation comparison tool for Australians — no ads, no commissions",
         "areaServed": "AU",
         "inLanguage": "en-AU",
@@ -2014,12 +2020,12 @@
     </div>
     <div class="hero-stats">
       <div class="stat-item">
-        <div class="stat-value" data-count="600" data-suffix="K+">0</div>
+        <div class="stat-value" data-count="670" data-suffix="K+">0</div>
         <div class="stat-label">SMSFs in Australia</div>
       </div>
       <div class="stat-item">
-        <div class="stat-value" data-count="10.4" data-suffix="T" data-prefix="$">0</div>
-        <div class="stat-label">Total super assets (2024)</div>
+        <div class="stat-value" data-count="4.4" data-suffix="T" data-prefix="$">0</div>
+        <div class="stat-label">Total super assets (Mar 2026)</div>
       </div>
       <div class="stat-item">
         <div class="stat-value" data-count="3500" data-prefix="$" data-suffix="+">0</div>
@@ -2549,9 +2555,9 @@
 <section id="case-studies">
   <div class="container">
     <div data-animate>
-      <div class="section-label">Real-World Scenarios</div>
-      <h2 class="section-title">Three Australians, Three Outcomes</h2>
-      <p class="section-subtitle">Click a profile to see a detailed breakdown of why their situation points to a specific recommendation.</p>
+      <div class="section-label">Illustrative Scenarios</div>
+      <h2 class="section-title">Three Hypothetical Australians, Three Outcomes</h2>
+      <p class="section-subtitle">Click a profile to see a detailed breakdown of why their situation points to a specific recommendation. These are hypothetical, illustrative examples built from typical balances and circumstances — not real clients or testimonials.</p>
     </div>
     <div class="case-grid">
       <div class="case-card" data-animate data-animate-delay="1" onclick="toggleCase(this)">
@@ -2828,8 +2834,8 @@
       <div class="timeline-item" data-animate data-animate-delay="1">
         <div class="timeline-num">1</div>
         <div class="timeline-body">
-          <div class="timeline-step-title">Get licenced financial advice</div>
-          <div class="timeline-step-desc">An SMSF is not suitable for everyone. A licenced financial adviser (AFSL holder) must determine that an SMSF is in your best interest before recommending it. This is a legal requirement under ASIC's advice obligations.</div>
+          <div class="timeline-step-title">Get licensed financial advice</div>
+          <div class="timeline-step-desc">An SMSF is not suitable for everyone. A licensed financial adviser (AFSL holder) must determine that an SMSF is in your best interest before recommending it. This is a legal requirement under ASIC's advice obligations.</div>
           <span class="timeline-step-time">Week 1–2</span>
         </div>
       </div>
@@ -3065,6 +3071,7 @@
     <div class="footer-links">
       <a href="/about.html">About &amp; Methodology</a>
       <a href="/articles/">All Articles</a>
+      <a href="/privacy.html">Privacy Policy</a>
       <span>Authoritative sources:</span>
       <a href="https://www.ato.gov.au/individuals-and-families/super-for-individuals-and-families/self-managed-super-funds-smsf" target="_blank" rel="noopener noreferrer">ATO — SMSFs</a>
       <a href="https://www.asic.gov.au/for-investors/superannuation/" target="_blank" rel="noopener noreferrer">ASIC — Super</a>
@@ -3779,9 +3786,9 @@ const glossaryTerms = [
   { name: 'BDBN', abbr: 'Binding Death Benefit Nomination', def: 'A legal instruction telling your SMSF trustees who must receive your super benefits when you die. Unlike a non-binding nomination, trustees have no discretion. BDBNs typically lapse after 3 years unless non-lapsing.' },
   { name: 'LRBA', abbr: 'Limited Recourse Borrowing Arrangement', def: 'The mechanism by which an SMSF can borrow money to purchase a single asset (e.g. property or shares). The lender\'s recourse is limited to that asset — they cannot claim other fund assets if the loan defaults.' },
   { name: 'Concessional Contribution', abbr: null, def: 'A before-tax contribution to super — including employer SG, salary sacrifice, and personal contributions claimed as a tax deduction. Taxed at 15% inside the fund. Capped at $32,500/year in 2026–27.' },
-  { name: 'Non-Concessional Contribution', abbr: 'NCC', def: 'An after-tax personal contribution to super. No tax deduction is claimed. Taxed at 0% inside the fund. Capped at $120,000/year, or $360,000 over 3 years using the bring-forward rule.' },
+  { name: 'Non-Concessional Contribution', abbr: 'NCC', def: 'An after-tax personal contribution to super. No tax deduction is claimed. Taxed at 0% inside the fund. Capped at $130,000/year in 2026–27, or $390,000 over 3 years using the bring-forward rule.' },
   { name: 'SG', abbr: 'Super Guarantee', def: 'The mandatory employer contribution — 12% of ordinary time earnings (or qualifying earnings from 1 July 2026 under Payday Super), the final scheduled increase. Counts toward your concessional contributions cap.' },
-  { name: 'Transfer Balance Cap', abbr: 'TBC', def: 'The maximum amount you can move from your super accumulation account into a tax-free pension phase account. Currently $1.9 million (indexed). Earnings on amounts in pension phase are tax-free.' },
+  { name: 'Transfer Balance Cap', abbr: 'TBC', def: 'The maximum amount you can move from your super accumulation account into a tax-free pension phase account. Currently $2.1 million (2026–27, indexed). Earnings on amounts in pension phase are tax-free.' },
   { name: 'Division 296 Tax', abbr: null, def: 'An additional 15% tax on super earnings attributed to balances above $3 million — taking the effective tax rate on those earnings to 30%. Applies to both realised and unrealised gains. In effect from 1 July 2026.' },
   { name: 'In-House Asset', abbr: 'IHA', def: 'An asset where the SMSF loans money to, or invests in, a related party. Limited to 5% of total fund assets. Breaching this limit is one of the most common SMSF compliance failures.' },
   { name: 'Arm\'s Length', abbr: null, def: 'The requirement that all SMSF transactions occur on terms that would be expected between unrelated parties. Buying, selling, or leasing assets at non-market prices to or from related parties breaches the SIS Act.' },
