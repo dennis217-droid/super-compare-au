@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mysuperchoices.com/</loc>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://mysuperchoices.com/articles/</loc>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -38,13 +38,13 @@
   </url>
   <url>
     <loc>https://mysuperchoices.com/articles/smsf-vs-australiansuper.html</loc>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://mysuperchoices.com/articles/smsf-annual-cost-guide.html</loc>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://mysuperchoices.com/articles/hostplus-vs-australiansuper-fees.html</loc>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://mysuperchoices.com/articles/how-to-set-up-smsf-australia.html</loc>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://mysuperchoices.com/articles/best-super-fund-australia-2026.html</loc>
-    <lastmod>2026-08-08</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -128,7 +128,7 @@
   </url>
   <url>
     <loc>https://mysuperchoices.com/articles/australian-retirement-trust-vs-unisuper-vs-hesta.html</loc>
-    <lastmod>2026-09-05</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -149,5 +149,9 @@
     <lastmod>2026-09-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mysuperchoices.com/articles/smsf-reforms-2026.html</loc>
+    <lastmod>2026-12-20</lastmod>
   </url>
 </urlset>

@@ -50,3 +50,4 @@ MySuperChoices is an independent Australian resource — not a financial adviser
 
 - [Articles index](https://mysuperchoices.com/articles/): Full filterable list of all guides above.
 - [Sitemap](https://mysuperchoices.com/sitemap.xml)
+- [SMSF reforms: what is proposed](https://mysuperchoices.com/articles/smsf-reforms-2026.html): Announced changes including a $295 levy and trustee education; not yet law.
