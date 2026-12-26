@@ -45,6 +45,7 @@ MySuperChoices is an independent Australian resource — not a financial adviser
 - [How to Wind Up an SMSF](https://mysuperchoices.com/articles/how-to-wind-up-smsf.html): The full ATO process, real costs (~$715+), and a realistic 3-4 month timeline.
 - [Excess Super Contributions Tax](https://mysuperchoices.com/articles/excess-super-contributions-tax.html): Go over your cap and you could face tax up to 94%. How it works and how to avoid it.
 - [Downsizer Super Contributions](https://mysuperchoices.com/articles/downsizer-contribution-guide.html): Add up to $300,000 per person to super from selling your home, from age 55, with no work test.
+- [SMSF returns by balance](https://mysuperchoices.com/articles/smsf-returns-by-balance.html): ATO 2024-25 return on assets for small and large SMSFs, and limits of comparing with MySuper.
 
 ## Optional
 
